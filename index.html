@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Unsplash API Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Unsplash API Search</h2>
+  <div class="search-bar">
+    <input id="searchInput" placeholder="Search for anything...">
+    <button onclick="searchXHR()">Search using XHR</button>
+    <button onclick="searchFetch()">Search using fetch (promises)</button>
+    <button onclick="searchAsync()">Search using fetch (async/await)</button>
+  </div>
+  <div id="images"></div>
+  <script src="script.js"></script>
+</body>
+</html>
